@@ -10,7 +10,7 @@ Các dự án mình làm xoay quanh tự học (hay giáo dục mã nguồn mở
 - [Khu thoát nghiện](https://github.com/khuthoatnghien) - (Tạm dừng cập nhật) Thoát khỏi nghiện ngập bằng cách hiểu luật chơi chứ không phải ép bản thân cai nghiện hay ném mình vào trại. Xây dựng dựa trên Easyway của Allen Carr và AVRT của Jack Trimpey.
 - [Thư trạm](https://github.com/thu-tram) - Cộng đồng dịch và sưu tầm sách + tài nguyên tự học miễn phí cũng như mã nguồn mở.
 - [Bunchaway](https://github.com/bunchaway) - Từ điển ngôn ngữ mở, phát triển từ dữ liệu của OVDP.
-- [Vimitan](https://github.com/yomitan-vi) - Tạo từ điển bằng Tiếng Việt cho Yomitan (Anh - Việt, Nhật - Việt .v.v.)
+- [Vimitan](https://github.com/vimitan) - Tạo từ điển bằng Tiếng Việt cho Yomitan (Anh - Việt, Nhật - Việt .v.v.)
 - [Thanh đạm xanh](https://github.com/thanhdamxanh) - Một trang chuyên về sống xanh, tối giản, tiết kiệm và hạn chế (hoặc không) rác thải.
 - [Dokuben](https://github.com/dokuben) - Một chương trình tương tự như "Khu học mở" và Hocbigg, nhưng được làm cho người Nhật.
 
